@@ -123,12 +123,12 @@ Building, evaluating, and optimizing predictive and deep learning models across 
 
 ## Core Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8957e5?style=flat-square)
-![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-1f6feb?style=flat-square)
-![Classic AI](https://img.shields.io/badge/Classic%20AI-0969da?style=flat-square)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<picture><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></picture>
+<picture><img src="https://img.shields.io/badge/Prompt%20Engineering-8957e5?style=flat-square" alt="Prompt Engineering"></picture>
+<picture><img src="https://img.shields.io/badge/Agentic%20Workflows-1f6feb?style=flat-square" alt="Agentic Workflows"></picture>
+<picture><img src="https://img.shields.io/badge/Classic%20AI-0969da?style=flat-square" alt="Classic AI"></picture>
+<picture><img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"></picture>
+<picture><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"></picture>
+<picture><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"></picture>
+<picture><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"></picture>
+<picture><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"></picture>
